@@ -1,43 +1,57 @@
 # Ivan Gabriel Achocalla
 
-**Software Engineer & Automation Specialist at [Solunika](https://solunika.com/)**
+```text
+$ whoami
+software engineer · automation · developer tooling · open source
 
-I build developer tools and test automation focused on reliable workflows. My current work
-includes Playwright test governance, local browser extensions, GitHub Actions, and MCP
-integrations written in TypeScript.
+$ current_focus
+MCP servers · Playwright · GitHub Actions · TypeScript · workflow automation
+```
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563eb?style=flat-square)](https://igabr13l.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ivan-achocalla/)
+Software Engineer & Automation Specialist at [Solunika](https://solunika.com/).
 
-## Selected projects
+I like building tools that remove repetitive work from development: integrations between systems,
+test automation, browser tooling, CI workflows, and small utilities that solve very specific problems.
 
-### [Playwright Quarantine Action](https://github.com/Igabr13l/playwright-quarantine-action)
+[![Portfolio](https://img.shields.io/badge/Portfolio-igabr13l.github.io-2563eb?style=flat-square)](https://igabr13l.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ivan_Achocalla-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ivan-achocalla/)
 
-A GitHub Action that keeps known flaky tests running without hiding unexpected failures.
-Every quarantine has an owner, ticket, and expiry date.
+## ./projects
 
-`TypeScript` `Playwright` `GitHub Actions`
+### [mcp-odoo](https://github.com/Igabr13l/mcp-odoo)
 
-### [Jira Ticket to Markdown](https://github.com/Igabr13l/jira-to-markdown)
+MCP server for connecting AI coding clients with Odoo 17+ workflows: projects, tickets,
+timesheets, attachments, task context, and GitLab integration.
 
-A privacy-focused Chrome extension that turns the current Jira Cloud issue into editable
-Markdown. Processing happens locally and requires no backend.
+`TypeScript` `MCP` `Odoo` `GitLab` `Automation`
 
-`TypeScript` `Chrome Extension` `Jira Cloud`
+### [playwright-quarantine-action](https://github.com/Igabr13l/playwright-quarantine-action)
 
-### [MCP Odoo](https://github.com/Igabr13l/mcp-odoo)
+GitHub Action for governed Playwright test quarantines. Known flaky tests keep running,
+while unexpected failures and expired quarantines still fail CI.
 
-An MCP server for working with Odoo projects, tickets, timesheets, attachments, and GitLab
-context from compatible AI clients.
+`TypeScript` `Playwright` `GitHub Actions` `Testing`
 
-`TypeScript` `Model Context Protocol` `Odoo` `GitLab`
+### [jira-to-markdown](https://github.com/Igabr13l/jira-to-markdown)
 
-## Focus
+Local Chrome extension that turns the currently open Jira Cloud issue into clean, editable
+Markdown. No backend and no network requests.
 
-- Test automation and flaky-test governance
-- Developer tooling and workflow automation
-- TypeScript, Node.js, Playwright, and GitHub Actions
-- Model Context Protocol integrations
+`TypeScript` `Chrome Extension` `Jira Cloud` `Privacy`
 
-Based in a remote timezone and open to collaborating on developer tooling and open-source
-automation projects.
+## ./interests
+
+```text
+developer experience     automation          test infrastructure
+AI-assisted development  browser internals   self-hosted tooling
+open source              APIs & integrations debugging weird things
+```
+
+## ./stack
+
+`TypeScript` · `JavaScript` · `Node.js` · `React` · `Next.js` · `Playwright` · `GitHub Actions`
+· `Docker` · `PostgreSQL` · `Git` · `Linux`
+
+---
+
+> Build small tools. Understand the system. Automate the boring parts.
