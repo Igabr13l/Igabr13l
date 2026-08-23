@@ -16,7 +16,7 @@ test automation, browser tooling, CI workflows, and small utilities that solve v
 [![Portfolio](https://img.shields.io/badge/Portfolio-igabr13l.github.io-2563eb?style=flat-square)](https://igabr13l.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ivan_Achocalla-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ivan-achocalla/)
 
-## ./projects
+## $ ls ./projects
 
 ### [mcp-odoo](https://github.com/Igabr13l/mcp-odoo)
 
@@ -39,7 +39,7 @@ Markdown. No backend and no network requests.
 
 `TypeScript` `Chrome Extension` `Jira Cloud` `Privacy`
 
-## ./interests
+## $ cat ./interests
 
 ```text
 developer experience     automation          test infrastructure
@@ -47,7 +47,7 @@ AI-assisted development  browser internals   self-hosted tooling
 open source              APIs & integrations debugging weird things
 ```
 
-## ./stack
+## $ cat ./stack
 
 `TypeScript` · `JavaScript` · `Node.js` · `React` · `Next.js` · `Playwright` · `GitHub Actions`
 · `Docker` · `PostgreSQL` · `Git` · `Linux`
